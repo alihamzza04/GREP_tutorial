@@ -1,0 +1,17 @@
+Hello world! This is a test file:
+unix is great os.
+unix is opensource.
+unix is free os.
+uNix is easy to learn.
+Learn unix .
+unix is a powerful.
+Welcome to the grep tutorial project.
+Rust is an amazing programming language.
+Learning regex patterns is fun and useful.
+This file contains some sample text to search through.
+You can practice your grep commands on this content.
+The quick brown fox jumps over the lazy dog.
+Programming is all about problem solving.
+Text processing is a common task in software development.
+Good luck with your Rust grep implementation!
+The End!
